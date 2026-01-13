@@ -174,3 +174,4 @@ clear API contracts, scalable backend design, and a modern responsive UI.
 It is intentionally structured to allow live scraping and persistence
 to be added without frontend changes.
 
+"# product-data-explorer" 
